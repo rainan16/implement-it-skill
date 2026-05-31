@@ -1,4 +1,4 @@
-# Implement Plan Skill
+# implement-plan
 
 > "Trust, but verify."
 > — Ronald Reagan
